@@ -95,13 +95,12 @@ The CS Chapter actively supports student participation in **IEEE Xtreme** — a 
 
 | Event | Date | Description |
 |---|---|---|
-| **IEEE Challenge Sphere 2025 – Awareness Session** | 2025 | Virtual session on IEEE's 7 innovation challenge tracks, co-organized with IEEE CS USJ |
-| **Awrudu with IEEE** | May 2025 | Festive New Year cultural celebration building student community |
-| **J'Pura Expedition 2.0** | May 3, 2025 | Future-focused orientation event for USJ students |
-| **LeadX '25** | January 2025 | Leadership grooming program for board members and committee leads |
+| **Beauty of Cloud - Sri Lanka's First Cloud Computing Initiative** | 2025-2026| beautyofcloud.com
+| **AlgoAce** | 2025-2026 
+| **J'Pura Xtreme** | Premire Progamming Competiion in Sri Lanka
+| **Industry 200** | Leadership grooming program for board members and committee leads |
 | **J'pura Xtreme Hackathon 1.0** | September 2024 | First DSA-focused hackathon at USJ |
-| **Road to Legacy 1.0** | February 2024 | 1st-year student industry orientation program |
-| **IEEE Xtreme 17.0** | 2023 | 24-hour global competitive programming challenge |
+| **IEEE Xtreme 20.0** | 2026 | 24-hour global competitive programming challenge |
 
 ---
 
@@ -179,6 +178,6 @@ Joining the IEEE CS Student Branch Chapter – USJ gives you access to:
 *IEEE Computer Society Student Branch Chapter*  
 *University of Sri Jayewardenepura · IEEE Sri Lanka Section · Region 10*
 
-**© 2024–2025 IEEE CS Student Branch Chapter, USJ. All rights reserved.**
+**© 2026 IEEE CS Student Branch Chapter, University of Sri Jayewardenepura. All rights reserved.**
 
 </div>
